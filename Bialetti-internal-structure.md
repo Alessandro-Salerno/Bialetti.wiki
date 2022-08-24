@@ -32,6 +32,11 @@ BialettiExceptionHandler
         |       |__ BialettiUDPClient
         |__ BialettiTCPServerClient
 
+BialettiTCPConnection
+BialettiUDPConnection
+|__ BialettiUDPClientConnection
+|__ BialettiUDPServerSocket
+
 InputStreamReader
 |__ BialettiInputStreamReader
 
